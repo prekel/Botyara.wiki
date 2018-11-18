@@ -1,0 +1,1 @@
+Документация: [https://prekel.github.io/Botyara/](https://prekel.github.io/Botyara/)
